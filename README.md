@@ -4,6 +4,8 @@ A low-cost environmental sensing prototype built with an Arduino Nano, an MQ-ser
 
 The project combines **embedded systems, electronics, Python, serial communication, data logging, visualization, and engineering iteration**.
 
+![Completed room air monitor prototype](hardware/photos/complete-prototype-side-view.jpeg)
+
 ## Project Goal
 
 I wanted to design a small system that could continuously collect relative air-sensor measurements from a room, display live readings locally, and save the measurements to a computer for later analysis.
@@ -58,6 +60,26 @@ The signals are intentionally reported as **raw/relative measurements**. The pro
 - data-processing and visualization pipeline
 - engineering documentation for wiring and limitations
 
+## Prototype Build
+
+The final prototype was assembled on a breadboard and connected to the Arduino Nano over USB. The photos below document both the completed sensing system and earlier subsystem-testing stages.
+
+### Full prototype
+
+![Top view of the completed prototype](hardware/photos/complete-prototype-top-view.jpeg)
+
+### Dust sensor and breadboard wiring
+
+![Dust sensor and breadboard wiring](hardware/photos/dust-sensor-and-breadboard.jpeg)
+
+### Arduino Nano breadboard setup
+
+![Arduino Nano mounted on the breadboard](hardware/photos/arduino-nano-breadboard.jpeg)
+
+### OLED subsystem testing
+
+![OLED testing stage](hardware/photos/oled-testing-stage.jpeg)
+
 ## Repository Structure
 
 ```text
@@ -86,6 +108,11 @@ room-air-monitor/
 ├── hardware/
 │   ├── wiring.md
 │   └── photos/
+│       ├── complete-prototype-side-view.jpeg
+│       ├── complete-prototype-top-view.jpeg
+│       ├── dust-sensor-and-breadboard.jpeg
+│       ├── arduino-nano-breadboard.jpeg
+│       └── oled-testing-stage.jpeg
 └── docs/
     └── engineering_report.md
 ```
